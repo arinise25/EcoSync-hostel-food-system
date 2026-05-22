@@ -1,0 +1,22 @@
+Day,Meal,ItemName,CostPerKg
+Monday,breakfast,Poha,45
+Monday,lunch,Dal Rice,50
+Monday,dinner,Chapati Sabzi,55
+Tuesday,breakfast,Upma,40
+Tuesday,lunch,Chole Bhature,60
+Tuesday,dinner,Aloo Paratha,65
+Wednesday,breakfast,Idli Sambar,50
+Wednesday,lunch,Rajma Chawal,55
+Wednesday,dinner,Paneer Butter Masala,120
+Thursday,breakfast,Aloo Poori,45
+Thursday,lunch,Kadhi Pakora,45
+Thursday,dinner,Veg Biryani,80
+Friday,breakfast,Sandwich,60
+Friday,lunch,Dal Makhani,70
+Friday,dinner,Matar Paneer,110
+Saturday,breakfast,Masala Dosa,60
+Saturday,lunch,Mixed Veg Curry,50
+Saturday,dinner,Chicken Curry,150
+Sunday,breakfast,Chole Kulche,70
+Sunday,lunch,Mutton Rogan Josh,250
+Sunday,dinner,Egg Curry,90
